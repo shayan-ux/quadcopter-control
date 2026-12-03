@@ -1,0 +1,6 @@
+*.slxc
+*.slx.autosave
+*.mlx.autosave
+slprj/
+*_rtw/
+out.mat
